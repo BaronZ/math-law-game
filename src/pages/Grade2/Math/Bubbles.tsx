@@ -39,6 +39,7 @@ export default function BubblesGame({ levels, unlockedLevel, onUnlock, onBack }:
   const [streak, setStreak] = useState(0)
   const [burstId, setBurstId] = useState<number | null>(null)
   const [fallId, setFallId] = useState<number | null>(null)
+  const [lastSpawnTime, setLastSpawnTime] = useState(0)
 
   const questions = levels[currentLevel] || []
 
@@ -50,9 +51,9 @@ export default function BubblesGame({ levels, unlockedLevel, onUnlock, onBack }:
       id: totalSpawned * 10 + i,
       text: `${q.text}=${opt}`,
       answer: q.answer,
-      left: 10 + (i * 22) + Math.random() * 6,
-      bottom: -60 - Math.random() * 40,
-      speed: 0.8 + Math.random() * 0.6,
+      left: 8 + (i * 22) + Math.random() * 4,
+      bottom: -20 - Math.random() * 20,
+      speed: 0.25 + Math.random() * 0.2,
       color: COLORS[i % COLORS.length],
     }))
     setBubbles((prev) => [...prev, ...newBubbles])
@@ -65,18 +66,21 @@ export default function BubblesGame({ levels, unlockedLevel, onUnlock, onBack }:
       setBubbles((prev) =>
         prev
           .map((b) => ({ ...b, bottom: b.bottom + b.speed }))
-          .filter((b) => b.bottom < 420)
+          .filter((b) => b.bottom < 360)
       )
-    }, 16)
+    }, 30)
     return () => clearInterval(interval)
   }, [phase])
 
   useEffect(() => {
     if (phase !== 'playing') return
-    if (bubbles.length === 0 || bubbles.every((b) => b.bottom > 100)) {
+    const now = Date.now()
+    const canSpawn = now - lastSpawnTime > 2000
+    if (canSpawn && (bubbles.length === 0 || bubbles.every((b) => b.bottom > 120))) {
       spawn()
+      setLastSpawnTime(now)
     }
-  }, [bubbles, phase, spawn])
+  }, [bubbles, phase, spawn, lastSpawnTime])
 
   const handleClick = (b: BubbleItem) => {
     const val = Number(b.text.split('=')[1])
@@ -117,6 +121,7 @@ export default function BubblesGame({ levels, unlockedLevel, onUnlock, onBack }:
     setStreak(0)
     setBurstId(null)
     setFallId(null)
+    setLastSpawnTime(0)
     setPhase('playing')
   }
 
