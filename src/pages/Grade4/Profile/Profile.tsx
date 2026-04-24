@@ -96,7 +96,7 @@ export default function Profile() {
         <h3 className={styles.sectionTitle}>网站数据</h3>
         <div className={styles.visitRow}>
           <img
-            src="https://hits.sh/github.com/BaronZ/math-law-game.svg?style=flat-square&label=本站访问量&color=ff8c42"
+            src="https://visitor-badge.laobi.icu/badge?page_id=BaronZ.math-law-game&left_text=本站访问量"
             alt="本站访问量"
             className={styles.visitImg}
           />
