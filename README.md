@@ -1,9 +1,21 @@
 # 运算律大冒险
 
-一个专为小学四年级学生设计的运算律学习网站，基于 React + TypeScript + Vite 构建，可部署在 GitHub Pages 上，无需后端服务。
+一个专为小学二年级和四年级学生设计的数学与语文学习网站，基于 React + TypeScript + Vite 构建，可部署在 GitHub Pages 上，无需后端服务。
+
+## 访问地址
+
+**在线访问**: [https://baronz.github.io/math-law-game](https://baronz.github.io/math-law-game)
+
+**GitHub 仓库**: [https://github.com/BaronZ/math-law-game](https://github.com/BaronZ/math-law-game)
 
 ## 功能特色
 
+### 二年级学习专区
+- **语文模块**：汉字拼音乐园、看图猜成语、诗词填空等互动游戏
+- **数学模块**：找规律填数、速算练习、图形识别等趣味数学
+- **气泡游戏**：慢速气泡点击游戏，适合低年级学生操作
+
+### 四年级运算律
 - **知识学习**：五大运算律（加法交换律/结合律、乘法交换律/结合律、分配律）的图文讲解与口诀记忆
 - **练习场**：支持分类型专项练习与混合随机练习，连对奖励机制
 - **挑战赛**：60秒限时速算，星级评定与本地排行榜
