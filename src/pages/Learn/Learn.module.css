@@ -1,0 +1,36 @@
+.learn {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 12px;
+}
+
+.progress {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.progressBar {
+  width: 100%;
+  max-width: 320px;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 999px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-orange), var(--primary-blue));
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}

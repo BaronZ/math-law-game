@@ -1,0 +1,145 @@
+.wrongBook {
+  animation: fadeIn 0.4s ease-out;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.clearBtn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--error);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.empty {
+  text-align: center;
+  padding: 48px 20px;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  color: var(--text-secondary);
+}
+
+.emptyIcon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+}
+
+.itemHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.lawTag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  background: #e3f2fd;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.date {
+  font-size: 0.75rem;
+  color: #aaa;
+}
+
+.question {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.wrongAnswer {
+  font-size: 0.85rem;
+  color: var(--error);
+  margin-bottom: 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actionBtn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #f0f0f0;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.actionBtn:hover {
+  background: #e0e0e0;
+}
+
+.redoBox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.redoInput {
+  width: 120px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 2px solid var(--primary-blue);
+  border-radius: 10px;
+  outline: none;
+}
+
+.redoBtn {
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: var(--primary-orange);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.redoCorrect {
+  font-size: 0.85rem;
+  color: var(--success);
+  font-weight: 700;
+}
+
+.redoWrong {
+  font-size: 0.85rem;
+  color: var(--error);
+  font-weight: 700;
+}

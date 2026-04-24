@@ -1,0 +1,140 @@
+.challenge {
+  animation: fadeIn 0.4s ease-out;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 16px;
+}
+
+.rules {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+  line-height: 1.8;
+}
+
+.rules ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  color: var(--text-secondary);
+}
+
+.startBtn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--primary-orange);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+
+.startBtn:hover {
+  background: #e67a32;
+}
+
+.infoBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.endBtn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--error);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.resultCard {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+}
+
+.resultTitle {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.stars {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.starOn {
+  color: #FFD54F;
+}
+
+.starOff {
+  color: #e0e0e0;
+}
+
+.resultStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.leaderboard {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.leaderboard h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.table th,
+.table td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.table th {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .resultStats {
+    grid-template-columns: 1fr;
+  }
+
+  .infoBar {
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+}

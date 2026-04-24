@@ -1,0 +1,113 @@
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.titleRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--text-main);
+}
+
+.formula {
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  background: #f5f5f5;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.toggle {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.body {
+  margin-top: 12px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.rhyme {
+  font-size: 1rem;
+  color: var(--primary-orange);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin: 0 0 12px;
+  line-height: 1.6;
+}
+
+.examples {
+  font-size: 0.9rem;
+}
+
+.example {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-top: 8px;
+}
+
+.exText {
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.exExplain {
+  color: var(--text-secondary);
+}
+
+.learnBtn {
+  margin-top: 14px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--primary-blue);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.learnBtn:hover {
+  background: #357abd;
+}
+
+.learnedBadge {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--success);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
