@@ -91,6 +91,17 @@ export default function Profile() {
         <h3 className={styles.sectionTitle}>成就徽章</h3>
         <AchievementBadge unlockedIds={state.achievements} />
       </div>
+
+      <div className={styles.card}>
+        <h3 className={styles.sectionTitle}>网站数据</h3>
+        <div className={styles.visitRow}>
+          <img
+            src="https://hits.sh/github.com/BaronZ/math-law-game.svg?style=flat-square&label=本站访问量&color=ff8c42"
+            alt="本站访问量"
+            className={styles.visitImg}
+          />
+        </div>
+      </div>
     </div>
   )
 }
