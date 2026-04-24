@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useGame } from '../../context/GameContext'
-import AchievementBadge from '../../components/AchievementBadge/AchievementBadge'
+import { useGame } from '../../../context/GameContext'
+import AchievementBadge from '../../../components/AchievementBadge/AchievementBadge'
 import styles from './Profile.module.css'
 
 export default function Profile() {
@@ -77,7 +77,7 @@ export default function Profile() {
           <h3 className={styles.sectionTitle}>错题本</h3>
           <button
             className={styles.linkBtn}
-            onClick={() => navigate('/wrong-book')}
+            onClick={() => navigate('/grade4/wrong-book')}
           >
             查看全部 →
           </button>

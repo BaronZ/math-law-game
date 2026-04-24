@@ -1,13 +1,13 @@
 import { useNavigate } from 'react-router-dom'
-import { useGame } from '../../context/GameContext'
-import { laws } from '../../data/laws'
+import { useGame } from '../../../context/GameContext'
+import { laws } from '../../../data/laws'
 import styles from './Home.module.css'
 
 const entries = [
-  { to: '/learn', label: '知识学习', icon: '📚', desc: '五大运算律，轻松掌握', color: '#4A90D9' },
-  { to: '/practice', label: '练习场', icon: '✏️', desc: '分类型练习，巩固提升', color: '#66BB6A' },
-  { to: '/challenge', label: '挑战赛', icon: '⏱️', desc: '限时速算，挑战极限', color: '#FF8C42' },
-  { to: '/profile', label: '个人中心', icon: '🏅', desc: '查看成就与错题', color: '#AB47BC' },
+  { to: '/grade4/learn', label: '知识学习', icon: '📚', desc: '五大运算律，轻松掌握', color: '#4A90D9' },
+  { to: '/grade4/practice', label: '练习场', icon: '✏️', desc: '分类型练习，巩固提升', color: '#66BB6A' },
+  { to: '/grade4/challenge', label: '挑战赛', icon: '⏱️', desc: '限时速算，挑战极限', color: '#FF8C42' },
+  { to: '/grade4/profile', label: '个人中心', icon: '🏅', desc: '查看成就与错题', color: '#AB47BC' },
 ]
 
 export default function Home() {

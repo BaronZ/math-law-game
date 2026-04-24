@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
-import { genQuestion } from '../../utils/question'
-import { useGame } from '../../context/GameContext'
-import QuestionPanel from '../../components/QuestionPanel/QuestionPanel'
+import { genQuestion } from '../../../utils/question'
+import { useGame } from '../../../context/GameContext'
+import QuestionPanel from '../../../components/QuestionPanel/QuestionPanel'
 import styles from './Challenge.module.css'
 
 const TOTAL_TIME = 60

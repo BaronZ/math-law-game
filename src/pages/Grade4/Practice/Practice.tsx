@@ -1,8 +1,8 @@
 import { useState, useCallback } from 'react'
-import { type LawType, genQuestion } from '../../utils/question'
-import { useGame } from '../../context/GameContext'
-import QuestionPanel from '../../components/QuestionPanel/QuestionPanel'
-import { laws } from '../../data/laws'
+import { type LawType, genQuestion } from '../../../utils/question'
+import { useGame } from '../../../context/GameContext'
+import QuestionPanel from '../../../components/QuestionPanel/QuestionPanel'
+import { laws } from '../../../data/laws'
 import styles from './Practice.module.css'
 
 export default function Practice() {

@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { useGame } from '../../context/GameContext'
-import { type WrongRecord } from '../../utils/storage'
+import { useGame } from '../../../context/GameContext'
+import { type WrongRecord } from '../../../utils/storage'
 import styles from './WrongBook.module.css'
 
 export default function WrongBook() {

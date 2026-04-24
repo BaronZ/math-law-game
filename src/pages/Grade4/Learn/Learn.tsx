@@ -1,6 +1,6 @@
-import { laws } from '../../data/laws'
-import { useGame } from '../../context/GameContext'
-import LawCard from '../../components/LawCard/LawCard'
+import { laws } from '../../../data/laws'
+import { useGame } from '../../../context/GameContext'
+import LawCard from '../../../components/LawCard/LawCard'
 import styles from './Learn.module.css'
 
 export default function Learn() {

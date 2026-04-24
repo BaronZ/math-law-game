@@ -1,0 +1,96 @@
+.home {
+  animation: fadeIn 0.5s ease-out;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 16px 0 28px;
+}
+
+.mascot {
+  font-size: 4rem;
+  margin-bottom: 8px;
+  animation: pop 1s ease-out infinite alternate;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--primary-orange);
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.entries {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.entryCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--card-bg);
+  border: none;
+  border-radius: 18px;
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.entryCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.entryIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.entryContent {
+  flex: 1;
+  text-align: left;
+}
+
+.entryLabel {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.entryDesc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.entryArrow {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .mascot {
+    font-size: 3rem;
+  }
+}

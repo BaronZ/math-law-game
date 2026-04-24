@@ -1,0 +1,57 @@
+.container {
+  animation: fadeIn 0.4s ease-out;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 16px;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+
+.totalRow {
+  text-align: center;
+}
+
+.totalNum {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--primary-orange);
+}
+
+.totalLabel {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.sectionTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.gameList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gameRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: #fafafa;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
