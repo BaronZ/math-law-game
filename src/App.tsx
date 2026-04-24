@@ -12,6 +12,10 @@ import Grade2Home from './pages/Grade2/Home/Grade2Home'
 import Grade2Chinese from './pages/Grade2/Chinese/Grade2Chinese'
 import Grade2Math from './pages/Grade2/Math/Grade2Math'
 import Grade2Profile from './pages/Grade2/Profile/Grade2Profile'
+import Grade1Home from './pages/Grade1/Home/Grade1Home'
+import Grade1Chinese from './pages/Grade1/Chinese/Grade1Chinese'
+import Grade1Math from './pages/Grade1/Math/Grade1Math'
+import Grade1Profile from './pages/Grade1/Profile/Grade1Profile'
 
 export default function App() {
   return (
@@ -29,6 +33,10 @@ export default function App() {
           <Route path="/grade2/chinese" element={<Grade2Chinese />} />
           <Route path="/grade2/math" element={<Grade2Math />} />
           <Route path="/grade2/profile" element={<Grade2Profile />} />
+          <Route path="/grade1" element={<Grade1Home />} />
+          <Route path="/grade1/chinese" element={<Grade1Chinese />} />
+          <Route path="/grade1/math" element={<Grade1Math />} />
+          <Route path="/grade1/profile" element={<Grade1Profile />} />
         </Route>
       </Routes>
     </GameProvider>
